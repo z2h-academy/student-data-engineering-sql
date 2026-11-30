@@ -1,0 +1,16 @@
+# Entorno y credenciales
+.venv/
+venv/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Jupyter
+*.db
+jupysql-config.sql
+
+# Sistema
+.DS_Store
